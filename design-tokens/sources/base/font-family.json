@@ -1,0 +1,15 @@
+{
+  "_comment": "Gerado pelo Supernova a partir da lib Design Tokens do Nio.ds. Não edite à mão: a mudança entra pela lib.",
+  "type": {
+    "fontFamily": {
+      "brand": {
+        "value": "BW Gradual",
+        "type": "fontFamily"
+      },
+      "base": {
+        "value": "Plus Jakarta Sans",
+        "type": "fontFamily"
+      }
+    }
+  }
+}

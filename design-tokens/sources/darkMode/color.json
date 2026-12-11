@@ -1,0 +1,853 @@
+{
+  "_comment": "Gerado pelo Supernova a partir da lib Design Tokens do Nio.ds. Não edite à mão: a mudança entra pela lib.",
+  "active": {
+    "click": {
+      "value": "#74726552",
+      "type": "color"
+    },
+    "background": {
+      "value": "{colors.gray.700}",
+      "type": "color"
+    },
+    "border": {
+      "value": "{colors.neonGreen.400}",
+      "type": "color"
+    },
+    "icon": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "label": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "placeholder": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "onIcon": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "onLabel": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "onPlaceholder": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    }
+  },
+  "overlay": {
+    "onGradient": {
+      "value": "#2b2a238f",
+      "type": "color"
+    },
+    "default": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    }
+  },
+  "hoverOutline": {
+    "background": {
+      "value": "#8c8a7c52",
+      "type": "color"
+    },
+    "onBackground": {
+      "value": "#ffffff52",
+      "type": "color"
+    },
+    "backgroundInverse": {
+      "value": "#e4e3db52",
+      "type": "color"
+    }
+  },
+  "pressedOutline": {
+    "background": {
+      "value": "#8c8a7c52",
+      "type": "color"
+    },
+    "onBackground": {
+      "value": "#ffffff52",
+      "type": "color"
+    },
+    "backgroundInverse": {
+      "value": "#e4e3db52",
+      "type": "color"
+    }
+  },
+  "elements": {
+    "border": {
+      "value": "#5b594f52",
+      "type": "color"
+    },
+    "background01": {
+      "value": "{colors.gray.950}",
+      "type": "color"
+    },
+    "background02": {
+      "value": "{colors.gray.900}",
+      "type": "color"
+    },
+    "background03": {
+      "value": "{colors.gray.700}",
+      "type": "color"
+    },
+    "background04": {
+      "value": "{colors.neonGreen.700}",
+      "type": "color"
+    },
+    "background05": {
+      "value": "{colors.green.900}",
+      "type": "color"
+    },
+    "icon": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "notification": {
+      "value": "{colors.coral.500}",
+      "type": "color"
+    },
+    "onIcon": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "alwaysLight": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "alwaysDark": {
+      "value": "{colors.gray.900}",
+      "type": "color"
+    }
+  },
+  "textColor": {
+    "heading": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "lead": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "paragraph": {
+      "value": "{colors.gray.100}",
+      "type": "color"
+    },
+    "label": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "placeholder": {
+      "value": "{colors.gray.100}",
+      "type": "color"
+    },
+    "supportText": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "onHeading": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "onLead": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "onParagraph": {
+      "value": "{colors.gray.100}",
+      "type": "color"
+    },
+    "onDescription": {
+      "value": "{colors.gray.100}",
+      "type": "color"
+    },
+    "onLabel": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "onPlaceholder": {
+      "value": "{colors.gray.100}",
+      "type": "color"
+    },
+    "onSupportText": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "headingHighlight": {
+      "value": "{colors.neonGreen.400}",
+      "type": "color"
+    },
+    "labelHighlight": {
+      "value": "{colors.neonGreen.400}",
+      "type": "color"
+    },
+    "description": {
+      "value": "{colors.gray.100}",
+      "type": "color"
+    }
+  },
+  "surface": {
+    "background01": {
+      "value": "{colors.gray.950}",
+      "type": "color"
+    },
+    "background02": {
+      "value": "{colors.neonGreen.400}",
+      "type": "color"
+    }
+  },
+  "action": {
+    "primary": {
+      "background": {
+        "value": "{colors.neonGreen.400}",
+        "type": "color"
+      },
+      "border": {
+        "value": "{colors.neonGreen.400}",
+        "type": "color"
+      },
+      "icon": {
+        "value": "{colors.neonGreen.400}",
+        "type": "color"
+      },
+      "label": {
+        "value": "{colors.neonGreen.400}",
+        "type": "color"
+      },
+      "onBackground": {
+        "value": "{colors.gray.900}",
+        "type": "color"
+      },
+      "onIcon": {
+        "value": "{colors.gray.900}",
+        "type": "color"
+      },
+      "onLabel": {
+        "value": "{colors.gray.900}",
+        "type": "color"
+      }
+    },
+    "secondary": {
+      "background": {
+        "value": "{colors.neonGreen.400}",
+        "type": "color"
+      },
+      "border": {
+        "value": "{colors.neonGreen.400}",
+        "type": "color"
+      },
+      "icon": {
+        "value": "{colors.neonGreen.400}",
+        "type": "color"
+      },
+      "label": {
+        "value": "{colors.neonGreen.400}",
+        "type": "color"
+      },
+      "onBackground": {
+        "value": "{colors.gray.900}",
+        "type": "color"
+      },
+      "onIcon": {
+        "value": "{colors.gray.900}",
+        "type": "color"
+      },
+      "onLabel": {
+        "value": "{colors.gray.900}",
+        "type": "color"
+      }
+    }
+  },
+  "inverse": {
+    "background": {
+      "value": "{colors.gray.900}",
+      "type": "color"
+    },
+    "border": {
+      "value": "{colors.gray.900}",
+      "type": "color"
+    },
+    "icon": {
+      "value": "{colors.gray.900}",
+      "type": "color"
+    },
+    "heading": {
+      "value": "{colors.gray.900}",
+      "type": "color"
+    },
+    "paragraph": {
+      "value": "{colors.gray.900}",
+      "type": "color"
+    },
+    "label": {
+      "value": "{colors.gray.900}",
+      "type": "color"
+    },
+    "placeholder": {
+      "value": "{colors.gray.900}",
+      "type": "color"
+    },
+    "supportText": {
+      "value": "{colors.gray.900}",
+      "type": "color"
+    },
+    "onBackground": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "onBorder": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "onIcon": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "onHeading": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "onDescription": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "onParagraph": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "onLabel": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "onPlaceholder": {
+      "value": "{colors.gray.50}",
+      "type": "color"
+    },
+    "onSupportText": {
+      "value": "{colors.gray.0}",
+      "type": "color"
+    },
+    "description": {
+      "value": "{colors.gray.900}",
+      "type": "color"
+    }
+  },
+  "selected": {
+    "background": {
+      "value": "{colors.neonGreen.400}",
+      "type": "color"
+    },
+    "border": {
+      "value": "{colors.neonGreen.400}",
+      "type": "color"
+    },
+    "icon": {
+      "value": "{colors.neonGreen.400}",
+      "type": "color"
+    },
+    "label": {
+      "value": "{colors.neonGreen.400}",
+      "type": "color"
+    },
+    "onBackground": {
+      "value": "{colors.gray.900}",
+      "type": "color"
+    },
+    "onIcon": {
+      "value": "{colors.gray.900}",
+      "type": "color"
+    },
+    "onLabel": {
+      "value": "{colors.gray.900}",
+      "type": "color"
+    }
+  },
+  "unselected": {
+    "background": {
+      "value": "{colors.gray.500}",
+      "type": "color"
+    },
+    "border": {
+      "value": "{colors.gray.500}",
+      "type": "color"
+    },
+    "icon": {
+      "value": "{colors.gray.500}",
+      "type": "color"
+    }
+  },
+  "disabled": {
+    "background": {
+      "value": "{colors.gray.500}",
+      "type": "color"
+    },
+    "border": {
+      "value": "{colors.gray.500}",
+      "type": "color"
+    },
+    "icon": {
+      "value": "{colors.gray.0}",
+      "type": "color"
+    },
+    "label": {
+      "value": "{colors.gray.0}",
+      "type": "color"
+    },
+    "placeholder": {
+      "value": "{colors.gray.0}",
+      "type": "color"
+    },
+    "supportText": {
+      "value": "{colors.gray.0}",
+      "type": "color"
+    },
+    "onBackground": {
+      "value": "{colors.gray.0}",
+      "type": "color"
+    },
+    "onIcon": {
+      "value": "{colors.gray.0}",
+      "type": "color"
+    },
+    "onLabel": {
+      "value": "{colors.gray.0}",
+      "type": "color"
+    },
+    "onPlaceholder": {
+      "value": "{colors.gray.0}",
+      "type": "color"
+    },
+    "onSupportText": {
+      "value": "{colors.gray.0}",
+      "type": "color"
+    }
+  },
+  "focus": {
+    "focus": {
+      "value": "{colors.neonGreen.300}",
+      "type": "color"
+    }
+  },
+  "brand": {
+    "background": {
+      "value": "{colors.neonGreen.100}",
+      "type": "color"
+    },
+    "border": {
+      "value": "{colors.neonGreen.400}",
+      "type": "color"
+    },
+    "icon": {
+      "value": "{colors.neonGreen.400}",
+      "type": "color"
+    },
+    "label": {
+      "value": "{colors.neonGreen.400}",
+      "type": "color"
+    },
+    "placeholder": {
+      "value": "{colors.neonGreen.400}",
+      "type": "color"
+    },
+    "supportText": {
+      "value": "{colors.neonGreen.400}",
+      "type": "color"
+    },
+    "heading": {
+      "value": "{colors.neonGreen.400}",
+      "type": "color"
+    },
+    "paragraph": {
+      "value": "{colors.neonGreen.400}",
+      "type": "color"
+    },
+    "onBackground": {
+      "value": "{colors.neonGreen.200}",
+      "type": "color"
+    },
+    "onIcon": {
+      "value": "{colors.neonGreen.800}",
+      "type": "color"
+    },
+    "onLabel": {
+      "value": "{colors.neonGreen.800}",
+      "type": "color"
+    },
+    "onPlaceholder": {
+      "value": "{colors.neonGreen.800}",
+      "type": "color"
+    },
+    "onSupportText": {
+      "value": "{colors.neonGreen.800}",
+      "type": "color"
+    },
+    "onHeading": {
+      "value": "{colors.neonGreen.800}",
+      "type": "color"
+    },
+    "onParagraph": {
+      "value": "{colors.neonGreen.800}",
+      "type": "color"
+    },
+    "onDescription": {
+      "value": "{colors.neonGreen.800}",
+      "type": "color"
+    },
+    "description": {
+      "value": "{colors.neonGreen.400}",
+      "type": "color"
+    }
+  },
+  "neutral": {
+    "background": {
+      "value": "{colors.gray.100}",
+      "type": "color"
+    },
+    "border": {
+      "value": "{colors.gray.200}",
+      "type": "color"
+    },
+    "icon": {
+      "value": "{colors.gray.200}",
+      "type": "color"
+    },
+    "label": {
+      "value": "{colors.gray.200}",
+      "type": "color"
+    },
+    "placeholder": {
+      "value": "{colors.gray.200}",
+      "type": "color"
+    },
+    "supportText": {
+      "value": "{colors.gray.200}",
+      "type": "color"
+    },
+    "heading": {
+      "value": "{colors.gray.200}",
+      "type": "color"
+    },
+    "paragraph": {
+      "value": "{colors.gray.200}",
+      "type": "color"
+    },
+    "onBackground": {
+      "value": "{colors.gray.200}",
+      "type": "color"
+    },
+    "onIcon": {
+      "value": "{colors.gray.950}",
+      "type": "color"
+    },
+    "onLabel": {
+      "value": "{colors.gray.950}",
+      "type": "color"
+    },
+    "onPlaceholder": {
+      "value": "{colors.gray.950}",
+      "type": "color"
+    },
+    "onSupportText": {
+      "value": "{colors.gray.950}",
+      "type": "color"
+    },
+    "onHeading": {
+      "value": "{colors.gray.950}",
+      "type": "color"
+    },
+    "onParagraph": {
+      "value": "{colors.gray.950}",
+      "type": "color"
+    },
+    "onDescription": {
+      "value": "{colors.gray.950}",
+      "type": "color"
+    },
+    "description": {
+      "value": "{colors.gray.200}",
+      "type": "color"
+    }
+  },
+  "informative": {
+    "background": {
+      "value": "{colors.blue.200}",
+      "type": "color"
+    },
+    "border": {
+      "value": "{colors.blue.200}",
+      "type": "color"
+    },
+    "icon": {
+      "value": "{colors.blue.200}",
+      "type": "color"
+    },
+    "label": {
+      "value": "{colors.blue.200}",
+      "type": "color"
+    },
+    "placeholder": {
+      "value": "{colors.blue.200}",
+      "type": "color"
+    },
+    "supportText": {
+      "value": "{colors.blue.200}",
+      "type": "color"
+    },
+    "heading": {
+      "value": "{colors.blue.200}",
+      "type": "color"
+    },
+    "paragraph": {
+      "value": "{colors.blue.200}",
+      "type": "color"
+    },
+    "onBackground": {
+      "value": "{colors.blue.300}",
+      "type": "color"
+    },
+    "onIcon": {
+      "value": "{colors.blue.900}",
+      "type": "color"
+    },
+    "onLabel": {
+      "value": "{colors.blue.900}",
+      "type": "color"
+    },
+    "onPlaceholder": {
+      "value": "{colors.blue.900}",
+      "type": "color"
+    },
+    "onSupportText": {
+      "value": "{colors.blue.900}",
+      "type": "color"
+    },
+    "onHeading": {
+      "value": "{colors.blue.900}",
+      "type": "color"
+    },
+    "onParagraph": {
+      "value": "{colors.blue.900}",
+      "type": "color"
+    },
+    "onDescription": {
+      "value": "{colors.blue.900}",
+      "type": "color"
+    },
+    "description": {
+      "value": "{colors.blue.200}",
+      "type": "color"
+    }
+  },
+  "negative": {
+    "background": {
+      "value": "{colors.coral.200}",
+      "type": "color"
+    },
+    "border": {
+      "value": "{colors.coral.200}",
+      "type": "color"
+    },
+    "icon": {
+      "value": "{colors.coral.200}",
+      "type": "color"
+    },
+    "label": {
+      "value": "{colors.coral.200}",
+      "type": "color"
+    },
+    "placeholder": {
+      "value": "{colors.coral.200}",
+      "type": "color"
+    },
+    "supportText": {
+      "value": "{colors.coral.200}",
+      "type": "color"
+    },
+    "heading": {
+      "value": "{colors.coral.200}",
+      "type": "color"
+    },
+    "paragraph": {
+      "value": "{colors.coral.200}",
+      "type": "color"
+    },
+    "onBackground": {
+      "value": "{colors.coral.300}",
+      "type": "color"
+    },
+    "onIcon": {
+      "value": "{colors.coral.900}",
+      "type": "color"
+    },
+    "onLabel": {
+      "value": "{colors.coral.900}",
+      "type": "color"
+    },
+    "onPlaceholder": {
+      "value": "{colors.coral.900}",
+      "type": "color"
+    },
+    "onSupportText": {
+      "value": "{colors.coral.900}",
+      "type": "color"
+    },
+    "onHeading": {
+      "value": "{colors.coral.900}",
+      "type": "color"
+    },
+    "onParagraph": {
+      "value": "{colors.coral.900}",
+      "type": "color"
+    },
+    "onDescription": {
+      "value": "{colors.coral.900}",
+      "type": "color"
+    },
+    "description": {
+      "value": "{colors.coral.200}",
+      "type": "color"
+    }
+  },
+  "positive": {
+    "background": {
+      "value": "{colors.green.200}",
+      "type": "color"
+    },
+    "border": {
+      "value": "{colors.green.200}",
+      "type": "color"
+    },
+    "icon": {
+      "value": "{colors.green.200}",
+      "type": "color"
+    },
+    "label": {
+      "value": "{colors.green.200}",
+      "type": "color"
+    },
+    "placeholder": {
+      "value": "{colors.green.200}",
+      "type": "color"
+    },
+    "supportText": {
+      "value": "{colors.green.200}",
+      "type": "color"
+    },
+    "heading": {
+      "value": "{colors.green.200}",
+      "type": "color"
+    },
+    "paragraph": {
+      "value": "{colors.green.200}",
+      "type": "color"
+    },
+    "onBackground": {
+      "value": "{colors.green.300}",
+      "type": "color"
+    },
+    "onIcon": {
+      "value": "{colors.green.900}",
+      "type": "color"
+    },
+    "onLabel": {
+      "value": "{colors.green.900}",
+      "type": "color"
+    },
+    "onPlaceholder": {
+      "value": "{colors.green.900}",
+      "type": "color"
+    },
+    "onSupportText": {
+      "value": "{colors.green.900}",
+      "type": "color"
+    },
+    "onHeading": {
+      "value": "{colors.green.900}",
+      "type": "color"
+    },
+    "onParagraph": {
+      "value": "{colors.green.900}",
+      "type": "color"
+    },
+    "onDescription": {
+      "value": "{colors.green.900}",
+      "type": "color"
+    },
+    "description": {
+      "value": "{colors.green.200}",
+      "type": "color"
+    }
+  },
+  "warning": {
+    "background": {
+      "value": "{colors.yellow.200}",
+      "type": "color"
+    },
+    "border": {
+      "value": "{colors.yellow.200}",
+      "type": "color"
+    },
+    "icon": {
+      "value": "{colors.yellow.200}",
+      "type": "color"
+    },
+    "label": {
+      "value": "{colors.yellow.200}",
+      "type": "color"
+    },
+    "placeholder": {
+      "value": "{colors.yellow.200}",
+      "type": "color"
+    },
+    "supportText": {
+      "value": "{colors.yellow.200}",
+      "type": "color"
+    },
+    "heading": {
+      "value": "{colors.yellow.200}",
+      "type": "color"
+    },
+    "paragraph": {
+      "value": "{colors.yellow.200}",
+      "type": "color"
+    },
+    "onBackground": {
+      "value": "{colors.yellow.300}",
+      "type": "color"
+    },
+    "onIcon": {
+      "value": "{colors.yellow.800}",
+      "type": "color"
+    },
+    "onLabel": {
+      "value": "{colors.yellow.800}",
+      "type": "color"
+    },
+    "onPlaceholder": {
+      "value": "{colors.yellow.800}",
+      "type": "color"
+    },
+    "onSupportText": {
+      "value": "{colors.yellow.800}",
+      "type": "color"
+    },
+    "onHeading": {
+      "value": "{colors.yellow.800}",
+      "type": "color"
+    },
+    "onParagraph": {
+      "value": "{colors.yellow.800}",
+      "type": "color"
+    },
+    "onDescription": {
+      "value": "{colors.yellow.800}",
+      "type": "color"
+    },
+    "description": {
+      "value": "{colors.yellow.200}",
+      "type": "color"
+    }
+  }
+}

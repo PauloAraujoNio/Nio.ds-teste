@@ -1,0 +1,137 @@
+{
+  "_comment": "Gerado pelo Supernova a partir da lib Design Tokens do Nio.ds. Não edite à mão: a mudança entra pela lib.",
+  "shape": {
+    "shadows": {
+      "none": {
+        "x": {
+          "value": "0px",
+          "type": "dimension"
+        },
+        "y": {
+          "value": "0px",
+          "type": "dimension"
+        },
+        "b": {
+          "value": "0px",
+          "type": "dimension"
+        },
+        "s": {
+          "value": "0px",
+          "type": "dimension"
+        },
+        "o": {
+          "value": "0px",
+          "type": "dimension"
+        }
+      },
+      "sm": {
+        "x": {
+          "value": "0px",
+          "type": "dimension"
+        },
+        "y": {
+          "value": "8px",
+          "type": "dimension"
+        },
+        "b": {
+          "value": "24px",
+          "type": "dimension"
+        },
+        "s": {
+          "value": "-2px",
+          "type": "dimension"
+        },
+        "o": {
+          "value": "10px",
+          "type": "dimension"
+        }
+      },
+      "md": {
+        "x": {
+          "value": "0px",
+          "type": "dimension"
+        },
+        "y": {
+          "value": "16px",
+          "type": "dimension"
+        },
+        "b": {
+          "value": "32px",
+          "type": "dimension"
+        },
+        "s": {
+          "value": "-4px",
+          "type": "dimension"
+        },
+        "o": {
+          "value": "8px",
+          "type": "dimension"
+        }
+      },
+      "lg": {
+        "x": {
+          "value": "0px",
+          "type": "dimension"
+        },
+        "y": {
+          "value": "24px",
+          "type": "dimension"
+        },
+        "b": {
+          "value": "40px",
+          "type": "dimension"
+        },
+        "s": {
+          "value": "-6px",
+          "type": "dimension"
+        },
+        "o": {
+          "value": "8px",
+          "type": "dimension"
+        }
+      },
+      "xl": {
+        "x": {
+          "value": "0px",
+          "type": "dimension"
+        },
+        "y": {
+          "value": "32px",
+          "type": "dimension"
+        },
+        "b": {
+          "value": "48px",
+          "type": "dimension"
+        },
+        "s": {
+          "value": "-8px",
+          "type": "dimension"
+        },
+        "o": {
+          "value": "8px",
+          "type": "dimension"
+        }
+      }
+    }
+  },
+  "type": {
+    "fontWeight": {
+      "light": {
+        "value": "350px",
+        "type": "dimension"
+      },
+      "regular": {
+        "value": "500px",
+        "type": "dimension"
+      },
+      "medium": {
+        "value": "600px",
+        "type": "dimension"
+      },
+      "bold": {
+        "value": "700px",
+        "type": "dimension"
+      }
+    }
+  }
+}

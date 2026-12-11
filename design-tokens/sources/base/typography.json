@@ -1,0 +1,277 @@
+{
+  "_comment": "Gerado pelo Supernova a partir da lib Design Tokens do Nio.ds. Não edite à mão: a mudança entra pela lib.",
+  "nioDsSystem": {
+    "content": {
+      "display": {
+        "lg": {
+          "value": "700 {type.fontSize.xl}/124% {type.fontFamily.brand}",
+          "type": "typography",
+          "description": "Títulos de maior destaque, como capas, campanhas e momentos de marca. Usa a fonte brand. Line height $line-height-sm (124%) · Letter spacing $letter-spacing-negative (-3%)."
+        },
+        "md": {
+          "value": "700 {type.fontSize.lg}/124% {type.fontFamily.brand}",
+          "type": "typography",
+          "description": "Títulos de maior destaque, como capas, campanhas e momentos de marca. Usa a fonte brand. Line height $line-height-sm (124%) · Letter spacing $letter-spacing-negative (-3%)."
+        }
+      },
+      "heading": {
+        "lg": {
+          "value": "600 {type.fontSize.md}/132% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Títulos de tela e de seção. Use o maior tamanho para o título principal e os menores para os níveis abaixo. Line height $line-height-md (132%) · Letter spacing $letter-spacing-default (0%)."
+        },
+        "md": {
+          "value": "600 {type.fontSize.sm}/132% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Títulos de tela e de seção. Use o maior tamanho para o título principal e os menores para os níveis abaixo. Line height $line-height-md (132%) · Letter spacing $letter-spacing-default (0%)."
+        },
+        "sm": {
+          "value": "600 {type.fontSize.xs}/132% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Títulos de tela e de seção. Use o maior tamanho para o título principal e os menores para os níveis abaixo. Line height $line-height-md (132%) · Letter spacing $letter-spacing-default (0%)."
+        },
+        "xs": {
+          "value": "600 {type.fontSize.2xs}/132% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Títulos de tela e de seção. Use o maior tamanho para o título principal e os menores para os níveis abaixo. Line height $line-height-md (132%) · Letter spacing $letter-spacing-default (0%)."
+        }
+      },
+      "body": {
+        "paragraph": {
+          "value": "350 {type.fontSize.xs}/160% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Texto corrido de conteúdo, como explicações e descrições longas. Line height $line-height-lg (160%) · Letter spacing $letter-spacing-default (0%)."
+        },
+        "description": {
+          "value": "350 {type.fontSize.2xs}/132% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Texto de apoio curto, como legendas e detalhes de um item. Line height $line-height-md (132%) · Letter spacing $letter-spacing-default (0%)."
+        }
+      }
+    },
+    "system": {
+      "label": {
+        "lgE": {
+          "value": "600 {type.fontSize.xs}/100% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Versão com ênfase do Label LG. Use quando o texto de um componente grande precisa de destaque, como a ação principal de uma tela. Line height $line-height-default (100%) · Letter spacing $letter-spacing-default (0%)."
+        },
+        "lg": {
+          "value": "500 {type.fontSize.xs}/100% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Usado nos textos de componentes grandes (porte lg, altura 48), como botões de destaque e itens de lista maiores. Quando precisar de destaque, troque a cor, não o peso. Line height $line-height-default (100%) · Letter spacing $letter-spacing-default (0%)."
+        },
+        "mdE": {
+          "value": "600 {type.fontSize.2xs}/100% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Versão com ênfase do Label MD. Use quando o texto de um componente médio precisa de destaque, como um botão principal ou um item selecionado na lista. Line height $line-height-default (100%) · Letter spacing $letter-spacing-default (0%)."
+        },
+        "md": {
+          "value": "500 {type.fontSize.2xs}/100% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Usado nos textos de componentes médios (porte md, altura 40), como botões, chips, abas, itens de lista e títulos de campo. Quando precisar de destaque, troque a cor, não o peso. Line height $line-height-default (100%) · Letter spacing $letter-spacing-default (0%)."
+        },
+        "smE": {
+          "value": "600 {type.fontSize.3xs}/100% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Versão com ênfase do Label SM. Use quando o texto de um componente pequeno precisa de destaque, como uma aba ativa ou um chip selecionado. Line height $line-height-default (100%) · Letter spacing $letter-spacing-default (0%)."
+        },
+        "sm": {
+          "value": "500 {type.fontSize.3xs}/100% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Usado nos textos de componentes pequenos (porte sm, altura 32), como botões compactos, chips, abas e itens de lista. Quando precisar de destaque, troque a cor, não o peso. Line height $line-height-default (100%) · Letter spacing $letter-spacing-default (0%)."
+        }
+      },
+      "placeholder": {
+        "value": "350 {type.fontSize.2xs}/100% {type.fontFamily.base}",
+        "type": "typography",
+        "description": "Usado dentro dos campos (input, busca, select, data) para mostrar um exemplo do que preencher. Some quando a pessoa digita, e o texto digitado fica no mesmo tamanho. Line height $line-height-default (100%) · Letter spacing $letter-spacing-default (0%)."
+      },
+      "supportText": {
+        "value": "350 {type.fontSize.3xs}/124% {type.fontFamily.base}",
+        "type": "typography",
+        "description": "Usado abaixo dos campos para orientar o preenchimento ou avisar sobre um erro. Pode ter mais de uma linha. Line height $line-height-sm (124%) · Letter spacing $letter-spacing-default (0%)."
+      }
+    }
+  },
+  "webBeta": {
+    "content": {
+      "display": {
+        "lg": {
+          "value": "700 {type.fontSize.2xl}/124% {type.fontFamily.brand}",
+          "type": "typography",
+          "description": "Títulos de maior destaque, como capas, campanhas e momentos de marca. Usa a fonte brand. Line height $line-height-sm (124%) · Letter spacing $letter-spacing-negative (-3%)."
+        },
+        "md": {
+          "value": "700 {type.fontSize.xl}/124% {type.fontFamily.brand}",
+          "type": "typography",
+          "description": "Títulos de maior destaque, como capas, campanhas e momentos de marca. Usa a fonte brand. Line height $line-height-sm (124%) · Letter spacing $letter-spacing-negative (-3%)."
+        }
+      },
+      "heading": {
+        "lg": {
+          "value": "600 {type.fontSize.lg}/132% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Títulos de tela e de seção. Use o maior tamanho para o título principal e os menores para os níveis abaixo. Line height $line-height-md (132%) · Letter spacing $letter-spacing-default (0%)."
+        },
+        "md": {
+          "value": "600 {type.fontSize.md}/132% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Títulos de tela e de seção. Use o maior tamanho para o título principal e os menores para os níveis abaixo. Line height $line-height-md (132%) · Letter spacing $letter-spacing-default (0%)."
+        },
+        "sm": {
+          "value": "600 {type.fontSize.sm}/132% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Títulos de tela e de seção. Use o maior tamanho para o título principal e os menores para os níveis abaixo. Line height $line-height-md (132%) · Letter spacing $letter-spacing-default (0%)."
+        }
+      },
+      "body": {
+        "lead": {
+          "value": "350 {type.fontSize.sm}/160% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Parágrafo de abertura, logo depois de um título, para introduzir o conteúdo da seção. Line height $line-height-lg (160%) · Letter spacing $letter-spacing-default (0%)."
+        },
+        "paragraph": {
+          "value": "500 {type.fontSize.xs}/160% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Texto corrido de conteúdo, como explicações e descrições longas. Line height $line-height-lg (160%) · Letter spacing $letter-spacing-default (0%)."
+        },
+        "description": {
+          "value": "350 {type.fontSize.2xs}/132% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Texto de apoio curto, como legendas e detalhes de um item. Line height $line-height-md (132%) · Letter spacing $letter-spacing-default (0%)."
+        }
+      }
+    },
+    "system": {
+      "label": {
+        "lgE": {
+          "value": "600 {type.fontSize.sm}/132% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Versão com ênfase do Label LG. Use quando o texto de um componente grande precisa de destaque, como a ação principal de uma tela. Line height $line-height-md (132%) · Letter spacing $letter-spacing-default (0%)."
+        },
+        "lg": {
+          "value": "500 {type.fontSize.sm}/132% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Usado nos textos de componentes grandes (porte lg, altura 48), como botões de chamada principal e itens de navegação em destaque. Quando precisar de destaque, troque a cor, não o peso. Line height $line-height-md (132%) · Letter spacing $letter-spacing-default (0%)."
+        },
+        "mdE": {
+          "value": "600 {type.fontSize.xs}/132% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Versão com ênfase do Label MD. Use quando o texto de um componente médio precisa de destaque, como um botão principal ou um item selecionado na lista. Line height $line-height-md (132%) · Letter spacing $letter-spacing-default (0%)."
+        },
+        "md": {
+          "value": "500 {type.fontSize.xs}/132% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Usado nos textos de componentes médios (porte md, altura 40), como botões, abas, itens de menu, títulos de campo e o texto digitado nos campos. Quando precisar de destaque, troque a cor, não o peso. Line height $line-height-md (132%) · Letter spacing $letter-spacing-default (0%)."
+        },
+        "smE": {
+          "value": "600 {type.fontSize.2xs}/132% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Versão com ênfase do Label SM. Use quando o texto de um componente pequeno precisa de destaque, como uma aba ativa ou um chip selecionado. Line height $line-height-md (132%) · Letter spacing $letter-spacing-default (0%)."
+        },
+        "sm": {
+          "value": "500 {type.fontSize.2xs}/132% {type.fontFamily.base}",
+          "type": "typography",
+          "description": "Usado nos textos de componentes pequenos (porte sm, altura 32), como botões compactos, chips, abas, itens de tabela e filtros. Quando precisar de destaque, troque a cor, não o peso. Line height $line-height-md (132%) · Letter spacing $letter-spacing-default (0%)."
+        }
+      },
+      "placeholder": {
+        "value": "500 {type.fontSize.xs}/132% {type.fontFamily.base}",
+        "type": "typography",
+        "description": "Usado dentro dos campos (input, busca, select, data) para mostrar um exemplo do que preencher. Some quando a pessoa digita, e o texto digitado fica no mesmo tamanho. Line height $line-height-md (132%) · Letter spacing $letter-spacing-default (0%)."
+      },
+      "supportText": {
+        "value": "350 {type.fontSize.2xs}/160% {type.fontFamily.base}",
+        "type": "typography",
+        "description": "Usado abaixo dos campos para orientar o preenchimento ou avisar sobre um erro. Pode ter mais de uma linha. Line height $line-height-lg (160%) · Letter spacing $letter-spacing-default (0%)."
+      }
+    }
+  },
+  "heading": {
+    "h1": {
+      "value": "700 48px/57.6px Plus Jakarta Sans",
+      "type": "typography"
+    },
+    "h2": {
+      "value": "700 40px/52px Plus Jakarta Sans",
+      "type": "typography"
+    },
+    "h3": {
+      "value": "700 32px/43.2px Plus Jakarta Sans",
+      "type": "typography"
+    },
+    "h4": {
+      "value": "700 24px/33.6px Plus Jakarta Sans",
+      "type": "typography"
+    },
+    "h5": {
+      "value": "700 18px/26.1px Plus Jakarta Sans",
+      "type": "typography"
+    }
+  },
+  "display": {
+    "h1": {
+      "value": "700 64px/70.4px Bw Gradual",
+      "type": "typography"
+    },
+    "h2": {
+      "value": "700 48px/55.2px Bw Gradual",
+      "type": "typography"
+    },
+    "h3": {
+      "value": "700 40px/48px Bw Gradual",
+      "type": "typography"
+    },
+    "h4": {
+      "value": "700 32px/40px Bw Gradual",
+      "type": "typography"
+    },
+    "h5": {
+      "value": "700 28px/36.4px Bw Gradual",
+      "type": "typography"
+    }
+  },
+  "body": {
+    "regular": {
+      "value": "400 16px/24px Plus Jakarta Sans",
+      "type": "typography"
+    },
+    "semibold": {
+      "value": "600 16px/24px Plus Jakarta Sans",
+      "type": "typography"
+    },
+    "bold": {
+      "value": "700 16px/24px Plus Jakarta Sans",
+      "type": "typography"
+    },
+    "small": {
+      "regular": {
+        "value": "400 14px/20.3px Plus Jakarta Sans",
+        "type": "typography"
+      },
+      "semibold": {
+        "value": "600 14px/20.3px Plus Jakarta Sans",
+        "type": "typography"
+      },
+      "bold": {
+        "value": "700 14px/20.3px Plus Jakarta Sans",
+        "type": "typography"
+      }
+    }
+  },
+  "caption": {
+    "regular": {
+      "value": "400 12px/16px Plus Jakarta Sans",
+      "type": "typography"
+    },
+    "semibold": {
+      "value": "600 12px/16px Plus Jakarta Sans",
+      "type": "typography"
+    },
+    "bold": {
+      "value": "700 12px/16px Plus Jakarta Sans",
+      "type": "typography"
+    }
+  }
+}

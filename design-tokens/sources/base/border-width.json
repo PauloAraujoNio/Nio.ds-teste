@@ -1,0 +1,31 @@
+{
+  "_comment": "Gerado pelo Supernova a partir da lib Design Tokens do Nio.ds. Não edite à mão: a mudança entra pela lib.",
+  "shape": {
+    "borderWidth": {
+      "none": {
+        "value": "0px",
+        "type": "borderWidth"
+      },
+      "1x": {
+        "value": "1px",
+        "type": "borderWidth"
+      },
+      "2x": {
+        "value": "2px",
+        "type": "borderWidth"
+      },
+      "4x": {
+        "value": "4px",
+        "type": "borderWidth"
+      }
+    }
+  },
+  "border": {
+    "borderWidth": {
+      "default": {
+        "value": "{shape.borderWidth.1x}",
+        "type": "borderWidth"
+      }
+    }
+  }
+}

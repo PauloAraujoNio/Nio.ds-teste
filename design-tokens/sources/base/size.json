@@ -1,0 +1,83 @@
+{
+  "_comment": "Gerado pelo Supernova a partir da lib Design Tokens do Nio.ds. Não edite à mão: a mudança entra pela lib.",
+  "shape": {
+    "size": {
+      "none": {
+        "value": "0px",
+        "type": "size"
+      },
+      "half": {
+        "value": "4px",
+        "type": "size"
+      },
+      "1x": {
+        "value": "8px",
+        "type": "size"
+      },
+      "15x": {
+        "value": "12px",
+        "type": "size"
+      },
+      "2x": {
+        "value": "16px",
+        "type": "size"
+      },
+      "25x": {
+        "value": "20px",
+        "type": "size"
+      },
+      "3x": {
+        "value": "24px",
+        "type": "size"
+      },
+      "4x": {
+        "value": "32px",
+        "type": "size"
+      },
+      "5x": {
+        "value": "40px",
+        "type": "size"
+      },
+      "6x": {
+        "value": "48px",
+        "type": "size"
+      },
+      "7x": {
+        "value": "56px",
+        "type": "size"
+      },
+      "8x": {
+        "value": "64px",
+        "type": "size"
+      },
+      "10x": {
+        "value": "80px",
+        "type": "size"
+      },
+      "12x": {
+        "value": "96px",
+        "type": "size"
+      },
+      "16x": {
+        "value": "128px",
+        "type": "size"
+      },
+      "20x": {
+        "value": "160px",
+        "type": "size"
+      },
+      "24x": {
+        "value": "192px",
+        "type": "size"
+      },
+      "32x": {
+        "value": "256px",
+        "type": "size"
+      },
+      "40x": {
+        "value": "320px",
+        "type": "size"
+      }
+    }
+  }
+}

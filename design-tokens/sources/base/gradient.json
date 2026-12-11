@@ -1,0 +1,13 @@
+{
+  "_comment": "Gerado pelo Supernova a partir da lib Design Tokens do Nio.ds. Não edite à mão: a mudança entra pela lib.",
+  "skeleton": {
+    "light": {
+      "value": "linear-gradient(180deg, #d9d9d9 0%, #737373 100%)",
+      "type": "gradient"
+    },
+    "dark": {
+      "value": "linear-gradient(180deg, #d9d9d9 0%, #737373 100%)",
+      "type": "gradient"
+    }
+  }
+}
