@@ -1,0 +1,21 @@
+{
+  "_comment": "Gerado pelo Supernova a partir da lib Design Tokens do Nio.ds. Não edite à mão: a mudança entra pela lib.",
+  "shadows": {
+    "default": {
+      "value": "0px 8px 24px -2px #0d0d0d1a",
+      "type": "shadow"
+    },
+    "large": {
+      "value": "0px 16px 32px -4px #0d0d0d14",
+      "type": "shadow"
+    },
+    "xLarge": {
+      "value": "0px 24px 40px -6px #0d0d0d14",
+      "type": "shadow"
+    },
+    "2xLarge": {
+      "value": "0px 32px 48px -8px #0d0d0d14",
+      "type": "shadow"
+    }
+  }
+}

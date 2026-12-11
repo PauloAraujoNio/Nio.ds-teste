@@ -1,0 +1,43 @@
+{
+  "_comment": "Gerado pelo Supernova a partir da lib Design Tokens do Nio.ds. Não edite à mão: a mudança entra pela lib.",
+  "type": {
+    "fontSize": {
+      "3xs": {
+        "value": "12px",
+        "type": "fontSize"
+      },
+      "2xs": {
+        "value": "14px",
+        "type": "fontSize"
+      },
+      "xs": {
+        "value": "16px",
+        "type": "fontSize"
+      },
+      "sm": {
+        "value": "20px",
+        "type": "fontSize"
+      },
+      "md": {
+        "value": "24px",
+        "type": "fontSize"
+      },
+      "lg": {
+        "value": "32px",
+        "type": "fontSize"
+      },
+      "xl": {
+        "value": "40px",
+        "type": "fontSize"
+      },
+      "2xl": {
+        "value": "64px",
+        "type": "fontSize"
+      },
+      "3xl": {
+        "value": "80px",
+        "type": "fontSize"
+      }
+    }
+  }
+}

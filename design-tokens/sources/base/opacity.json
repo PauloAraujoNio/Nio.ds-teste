@@ -1,0 +1,25 @@
+{
+  "_comment": "Gerado pelo Supernova a partir da lib Design Tokens do Nio.ds. Não edite à mão: a mudança entra pela lib.",
+  "opacity": {
+    "none": {
+      "value": "0",
+      "type": "opacity"
+    },
+    "superLow": {
+      "value": "0.16",
+      "type": "opacity"
+    },
+    "low": {
+      "value": "0.32",
+      "type": "opacity"
+    },
+    "high": {
+      "value": "0.56",
+      "type": "opacity"
+    },
+    "superHigh": {
+      "value": "0.8",
+      "type": "opacity"
+    }
+  }
+}

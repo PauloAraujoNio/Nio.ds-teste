@@ -1,0 +1,37 @@
+{
+  "_comment": "Gerado pelo Supernova a partir da lib Design Tokens do Nio.ds. Não edite à mão: a mudança entra pela lib.",
+  "motion": {
+    "duration": {
+      "fast": {
+        "01": {
+          "value": "70ms",
+          "type": "duration"
+        },
+        "02": {
+          "value": "110ms",
+          "type": "duration"
+        }
+      },
+      "moderate": {
+        "01": {
+          "value": "150ms",
+          "type": "duration"
+        },
+        "02": {
+          "value": "240ms",
+          "type": "duration"
+        }
+      },
+      "slow": {
+        "01": {
+          "value": "400ms",
+          "type": "duration"
+        },
+        "02": {
+          "value": "700ms",
+          "type": "duration"
+        }
+      }
+    }
+  }
+}
